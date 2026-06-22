@@ -8,11 +8,155 @@
     "priority": 50
   },
   {
+    "name": "黑木耳",
+    "key": "heimuer",
+    "api_base": "https://json.heimuer.xyz/api.php/provide/vod",
+    "detail_base": "https://heimuer.tv",
+    "enabled": true,
+    "priority": 49
+  },
+  {
+    "name": "如意资源",
+    "key": "ruyi",
+    "api_base": "http://cj.rycjapi.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 48
+  },
+  {
+    "name": "暴风资源",
+    "key": "bfzy",
+    "api_base": "https://bfzyapi.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 47
+  },
+  {
     "name": "天涯资源",
     "key": "tyyszy",
     "api_base": "https://tyyszy.com/api.php/provide/vod",
     "detail_base": "",
     "enabled": true,
+    "priority": 46
+  },
+  {
+    "name": "非凡影视",
+    "key": "ffzy",
+    "api_base": "http://ffzy5.tv/api.php/provide/vod",
+    "detail_base": "http://ffzy5.tv",
+    "enabled": true,
+    "priority": 45
+  },
+  {
+    "name": "360资源",
+    "key": "zy360",
+    "api_base": "https://360zy.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 44
+  },
+  {
+    "name": "茅台资源",
+    "key": "maotaizy",
+    "api_base": "https://caiji.maotaizy.cc/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 43
+  },
+  {
+    "name": "卧龙资源",
+    "key": "wolong",
+    "api_base": "https://wolongzyw.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 42
+  },
+  {
+    "name": "极速资源",
+    "key": "jisu",
+    "api_base": "https://jszyapi.com/api.php/provide/vod",
+    "detail_base": "https://jszyapi.com",
+    "enabled": true,
+    "priority": 41
+  },
+  {
+    "name": "豆瓣资源",
+    "key": "dbzy",
+    "api_base": "https://dbzy.tv/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
     "priority": 40
+  },
+  {
+    "name": "魔爪资源",
+    "key": "mozhua",
+    "api_base": "https://mozhuazy.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 39
+  },
+  {
+    "name": "魔都资源",
+    "key": "mdzy",
+    "api_base": "https://www.mdzyapi.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 38
+  },
+  {
+    "name": "最大资源",
+    "key": "zuid",
+    "api_base": "https://api.zuidapi.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 37
+  },
+  {
+    "name": "樱花资源",
+    "key": "yinghua",
+    "api_base": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 36
+  },
+  {
+    "name": "无尽资源",
+    "key": "wujin",
+    "api_base": "https://api.wujinapi.me/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 35
+  },
+  {
+    "name": "旺旺短剧",
+    "key": "wwzy",
+    "api_base": "https://wwzy.tv/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 34
+  },
+  {
+    "name": "iKun资源",
+    "key": "ikun",
+    "api_base": "https://ikunzyapi.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 33
+  },
+  {
+    "name": "量子资源站",
+    "key": "lzi",
+    "api_base": "https://cj.lziapi.com/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 32
+  },
+  {
+    "name": "小猫咪资源",
+    "key": "xiaomaomi",
+    "api_base": "https://zy.xmm.hk/api.php/provide/vod",
+    "detail_base": "",
+    "enabled": true,
+    "priority": 31
   }
 ]
